@@ -1,10 +1,10 @@
-# NovaLake Data Platform
+# novalake-data-platform
 
 Production-grade Data Engineering project.
 
 ## Technology Stack
 
-- Databricks
+- .databricks/
 - PySpark
 - Delta Lake
 - AWS S3
