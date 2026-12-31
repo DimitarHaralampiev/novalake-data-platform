@@ -1,0 +1,12 @@
+resources:
+  jobs:
+    spark_smoke_test:
+      name: novalake-spark-smoke-test
+
+      max_concurrent_runs: 1
+
+      tasks:
+        - task_key: validate_spark_compute
+
+          notebook_task:
+            notebook_path: ../notebooks/spark_smoke_test.ipynb
