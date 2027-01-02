@@ -1,0 +1,11 @@
+resources:
+  jobs:
+    setup_bronze_transactions:
+      name: setup_bronze_transactions
+
+      tasks:
+        - task_key: setup_bronze
+          notebook_task:
+            notebook_path: ../notebooks/setup_bronze_transactions.ipynb
+            base_parameters:
+              catalog: ${var.catalog}
