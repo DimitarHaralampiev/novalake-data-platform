@@ -1,0 +1,14 @@
+resources:
+  jobs:
+    s3_smoke_integration_test:
+      name: novalake-s3-integration-smoke-test
+      max_concurrent_runs: 1
+      timeout_seconds: 600
+
+      tasks:
+        -task_key: validate_s3_access
+        notebook_task:
+          notebook_path: ../notebooks/s3_smoke_integration_test.ipynb
+          base_parameters:
+            source_path: s3://novalake-raw-dev/smoke/novalake_smoke_test.parquet
+            expeced_rows: "100"
